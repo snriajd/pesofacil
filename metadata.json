@@ -1,0 +1,5 @@
+{
+  "name": "PesoFácil - Gestão de Consignados",
+  "description": "Aplicativo mobile-first para controle de vendas consignadas por peso (gramas), focado em revendedores, controle de estoque e lucro real.",
+  "requestFramePermissions": []
+}
